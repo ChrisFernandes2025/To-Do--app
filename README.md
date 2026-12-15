@@ -29,6 +29,16 @@ O objetivo foi desenvolver uma aplicação simples para ajudar na organização 
 1. Descarregar os ficheiros do repositório.
 2. Abrir o ficheiro `index.html` no navegador.
 
+
+## 📸 Pré-visualização
+
+![To-Do List](todo-list-preview.png)
+
+## 🌐 Experimentar a aplicação
+
+[✅ Abrir To-Do List](https://chrisfernandes2025.github.io/To-Do--app/)
+
+
 ## 👩‍💻 Autora
 
 **Christina Fernandes**
